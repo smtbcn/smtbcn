@@ -33,6 +33,8 @@ Software Developer at **Zirve Bilgisayar** with 5+ years of production experienc
 | Project | Description | Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **[PaneCast](https://github.com/smtbcn/PaneCast)** | Cast any Mac/Windows window with isolated app audio to Android TV over local network — no cloud, no telemetry | C++ · Swift · Android TV | [Repo](https://github.com/smtbcn/PaneCast) |
+| **[GateGlance](https://github.com/smtbcn/gateglance)** | Open-source, zero-dependency macOS menu bar VPN & SSH vault controller | Swift · SwiftUI · AppKit | [Repo](https://github.com/smtbcn/gateglance) |
+| **[MacGlance](https://github.com/smtbcn/macglance)** | Lightweight macOS menu bar & desktop system monitor for CPU, memory, disk, and grouped app processes | Swift · SwiftUI · AppKit | [Repo](https://github.com/smtbcn/macglance) |
 | **[auto-store-release](https://github.com/smtbcn/auto-store-release)** | Agent-first & CLI automated release engine for Apple App Store and Google Play Store | Node.js · CLI · EAS | [Repo](https://github.com/smtbcn/auto-store-release) |
 | **Avian Pedigree** | Multi-tenant SaaS & offline-first mobile breeding platform with AI pedigree OCR (Gemini/Claude) | TypeScript · Node.js · PostgreSQL · React Native · Supabase | [Portfolio](https://sametbicen.dev/#work) |
 | **MilaDB** | Mobile MySQL/MariaDB database client with SSH tunnel, SSL/TLS, SQL console & security diagnostics | React Native · Kotlin · SQL · SSL/TLS | [App Store](https://apps.apple.com/tr/app/miladb-mysql-client/id6755659733) · [Play](https://play.google.com/store/apps/details?id=com.miladb.mysql) · [Android Repo](https://github.com/smtbcn/miladb.mysql) |
@@ -43,7 +45,7 @@ Software Developer at **Zirve Bilgisayar** with 5+ years of production experienc
 
 ### Core Stack
 - **Backend:** PHP · Laravel · Node.js · TypeScript · .NET · Python · REST · tRPC
-- **Mobile:** React Native · Expo · Swift · Kotlin · SQLite (Offline-First)
+- **Mobile & macOS:** React Native · Expo · Swift (SwiftUI / AppKit) · Kotlin · SQLite (Offline-First)
 - **Data & Infra:** MySQL · PostgreSQL · MSSQL · Redis · Docker · GitHub Actions · EAS Build · Sentry
 - **Frontend:** Vue · Nuxt · React · Electron · HTML/CSS
 
@@ -70,6 +72,8 @@ Software Developer at **Zirve Bilgisayar** with 5+ years of production experienc
 | Proje | Açıklama | Teknoloji | Bağlantılar |
 | :--- | :--- | :--- | :--- |
 | **[PaneCast](https://github.com/smtbcn/PaneCast)** | Mac/Windows penceresini yalnızca o uygulamanın sesiyle yerel ağdan Android TV'ye aktaran açık kaynak araç | C++ · Swift · Android TV | [Repo](https://github.com/smtbcn/PaneCast) |
+| **[GateGlance](https://github.com/smtbcn/gateglance)** | Dış bağımlılıksız, macOS menü çubuğundan tek tıkla çalışan açık kaynak VPN ve SSH kasası | Swift · SwiftUI · AppKit | [Repo](https://github.com/smtbcn/gateglance) |
+| **[MacGlance](https://github.com/smtbcn/macglance)** | Menü çubuğu ve masaüstü panelinde işlemci, bellek, disk ve uygulamaya göre gruplu süreç izleyicisi | Swift · SwiftUI · AppKit | [Repo](https://github.com/smtbcn/macglance) |
 | **[auto-store-release](https://github.com/smtbcn/auto-store-release)** | Apple App Store ve Google Play Store için ajan öncelikli ve CLI tabanlı otomatik yayın motoru | Node.js · CLI · EAS | [Repo](https://github.com/smtbcn/auto-store-release) |
 | **Avian Pedigree** | Çok kiracılı SaaS ve çevrimdışı mobil soy ağacı platformu; Gemini/Claude destekli belge tarama | TypeScript · Node.js · PostgreSQL · React Native · Supabase | [Portfolyo](https://sametbicen.dev/#work) |
 | **MilaDB** | SSH tüneli, SSL/TLS, SQL konsolu ve güvenlik tanı raporları içeren mobil MySQL/MariaDB istemcisi | React Native · Kotlin · SQL · SSL/TLS | [App Store](https://apps.apple.com/tr/app/miladb-mysql-client/id6755659733) · [Play](https://play.google.com/store/apps/details?id=com.miladb.mysql) · [Android Repo](https://github.com/smtbcn/miladb.mysql) |
